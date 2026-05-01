@@ -1,0 +1,14 @@
+### `.gitignore`
+```text
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables
+.env
+
+# Output Screenshots and PDF reports
+*.png
+*.jpg
+*.pdf
